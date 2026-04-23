@@ -1,0 +1,1 @@
+# AWS_Lammda_Bedrock_content-generation
